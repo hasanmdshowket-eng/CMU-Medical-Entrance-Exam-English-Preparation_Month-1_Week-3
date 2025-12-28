@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CMU Medical Entrance Exam: English Preparation Course</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: "Times New Roman", Times, serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background: #f8f9fa;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #1a5490 0%, #2c3e50 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .nav-tabs {
+            display: flex;
+            background: #34495e;
+            overflow-x: auto;
+        }
+        
+        .nav-tab {
+            flex: 1;
+            padding: 15px 20px;
+            background: none;
+            border: none;
+            color: white;
+            cursor: pointer;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 1em;
+            transition: all 0.3s;
+            white-space: nowrap;
+        }
+        
+        .nav-tab:hover {
+            background: #2c3e50;
+        }
+        
+        .nav-tab.active {
+            background: #1a5490;
+            font-weight: bold;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .section {
+            display: none;
+        }
+        
+        .section.active {
+            display: block;
+            animation: fadeIn 0.5s;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        h2 {
+            color: #1a5490;
+            font-size: 1.8em;
+            margin: 30px 0 15px 0;
+            border-bottom: 3px solid #e74c3c;
+            padding-bottom: 10px;
+        }
+        
+        h3 {
+            color: #2c3e50;
+            font-size: 1.4em;
+            margin: 25px 0 10px 0;
+        }
+        
+        .exam-structure-box {
+            background: #ecf0f1;
+            border-left: 5px solid #e74c3c;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .strategy-box {
+            background: #e8f4f8;
+            border-left: 5px solid #3498db;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        th {
+            background: #1a5490;
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: bold;
+        }
+        
+        td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        tr:nth-child(even) {
+            background: #f8f9fa;
+        }
+        
+        .hedging-spectrum {
+            display: flex;
+            justify-content: space-between;
+            margin: 20px 0;
+            padding: 20px;
+            background: linear-gradient(to right, #e74c3c, #f39c12, #3498db);
+            border-radius: 8px;
+            color: white;
+            font-weight: bold;
+        }
+        
+        .spectrum-item {
+            text-align: center;
+            flex: 1;
+        }
+        
+        .evidence-hierarchy {
+            background: #ecf0f1;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .hierarchy-item {
+            padding: 10px;
+            margin: 5px 0;
+            border-radius: 5px;
+        }
+        
+        .weak-evidence { background: #e74c3c; color: white; }
+        .moderate-evidence { background: #f39c12; color: white; }
+        .strong-evidence { background: #27ae60; color: white; }
+        
+        .idiom-card {
+            background: #f8f9fa;
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .idiom-card:hover {
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transform: translateY(-2px);
+        }
+        
+        .citation {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        
+        .bibliography {
+            background: #2c3e50;
+            color: white;
+            padding: 40px;
+            margin-top: 40px;
+        }
+        
+        .bibliography h2 {
+            color: white;
+            border-bottom: 3px solid #e74c3c;
+        }
+        
+        .bibliography-entry {
+            margin: 15px 0;
+            padding: 10px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 5px;
+            font-size: 0.9em;
+            line-height: 1.7;
+        }
+        
+        .footnote {
+            font-size: 0.8em;
+            color: #7f8c8d;
+            margin-top: 10px;
+            padding-top: 10px;
+            border-top: 1px dashed #bdc3c7;
+        }
+        
+        .practice-box {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+        
+        .visual-diagram {
+            text-align: center;
+            margin: 20px 0;
+        }
+        
+        .flowchart {
+            display: inline-block;
+            background: white;
+            border: 2px solid #1a5490;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .flow-step {
+            background: #3498db;
+            color: white;
+            padding: 10px 15px;
+            margin: 10px;
+            border-radius: 5px;
+            display: inline-block;
+        }
+        
+        .flow-arrow {
+            font-size: 2em;
+            color: #1a5490;
+            margin: 0 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>CMU Medical Entrance Exam English Preparation</h1>
+            <p>Comprehensive Training in Academic Hedging, Reading Comprehension & Medical Communication</p>
+        </div>
+        
+        <div class="nav-tabs">
+            <button class="nav-tab active" onclick="showSection('session1')">Session 1: Reading Strategy</button>
+            <button class="nav-tab" onclick="showSection('session2')">Session 2: Hedging & Tone</button>
+            <button class="nav-tab" onclick="showSection('session3')">Session 3: Vocabulary & Idioms</button>
+            <button class="nav-tab" onclick="showSection('session4')">Session 4: Situational Dialogue</button>
+            <button class="nav-tab" onclick="showSection('bibliography')">References</button>
+        </div>
+        
+        <div class="content">
+            <!-- Session 1: Reading Comprehension -->
+            <div id="session1" class="section active">
+                <h2>Session 1: Reading Comprehension & Evidence-Based Reasoning</h2>
+                
+                <h3>1.0 Exam Structure Context</h3>
+                <div class="exam-structure-box">
+                    <p><strong>Format:</strong> The Chiang Mai University Medical Entrance English test follows a 70-minute, 100-item multiple-choice format divided into two papers (Chiang Mai University, n.d.).</p>
+                    <ul>
+                        <li><strong>Paper 1:</strong> Grammar & Vocabulary (timed sections)</li>
+                        <li><strong>Paper 2:</strong> Reading Comprehension with True/False/Not Given questions</li>
+                        <li><strong>Key Constraint:</strong> All answers recorded on separate answer sheets; no extra time permitted</li>
+                    </ul>
+                </div>
+                
+                <h3>1.1 True/False/Not Given Strategy Framework</h3>
+                <p>The True/False/Not Given (T/F/NG) question type assesses candidates' ability to distinguish between factual information, contradictions, and absent information (ExamSnap, 2025). Research indicates this format shares structural similarities with IELTS and A-Level examinations (IELTSMaterial.com, 2025).</p>
+                
+                <div class="visual-diagram">
+                    <div class="flowchart">
+                        <h4 style="color: #1a5490;">Seven-Step Decision Process</h4>
+                        <div class="flow-step">1. Read Instructions</div>
+                        <span class="flow-arrow">→</span>
+                        <div class="flow-step">2. Analyze Statement</div>
+                        <span class="flow-arrow">→</span>
+                        <div class="flow-step">3. Predict Information</div>
+                        <br>
+                        <div class="flow-step">4. Scan Text</div>
+                        <span class="flow-arrow">→</span>
+                        <div class="flow-step">5. Intensive Reading</div>
+                        <span class="flow-arrow">→</span>
+                        <div class="flow-step">6. Apply Logic</div>
+                        <span class="flow-arrow">→</span>
+                        <div class="flow-step">7. Underline Evidence</div>
+                    </div>
+                </div>
+                
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Answer Type</th>
+                            <th>Definition</th>
+                            <th>Key Indicators</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>TRUE</strong></td>
+                            <td>Statement agrees completely with passage information</td>
+                            <td>All elements match (allowing paraphrasing)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>FALSE</strong></td>
+                            <td>Statement directly contradicts passage information</td>
+                            <td>One or more elements conflict</td>
+                        </tr>
+                        <tr>
+                            <td><strong>NOT GIVEN</strong></td>
+                            <td>Information is neither confirmed nor contradicted</td>
+                            <td>Statement contains elements absent from text</td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <div class="strategy-box">
+                    <h4>Common Traps & Solutions</h4>
+                    <p><em>Partial matching</em> occurs when one element matches but others don't. If any part contradicts, answer is FALSE; if merely absent, NOT GIVEN (ExamSnap, 2025). Strength distortions like "suggest" vs. "prove" should be flagged as FALSE (IELTS Jacky, n.d.). Passive/active voice confusion requires careful attention to agency (ExamSnap, 2025).</p>
+                </div>
+                
+                <div class="practice-box">
+                    <h4>Practice Application</h4>
+                    <p><strong>Statement:</strong> The vaccine <em>proved</em> 95% efficacy across all age groups.</p>
+                    <p><strong>Text:</strong> "Initial trials <em>suggest</em> that mRNA vaccines may offer substantial protection... Approximately 95% of participants developed antibodies, though protection appears to vary by age group."</p>
+                    <p><strong>Analysis:</strong> The statement uses stronger language ("proved") than the text ("suggest," "approximately," "appears to vary"), making this answer <strong>FALSE</strong> (IELTSMaterial.com, 2025).</p>
+                </div>
+            </div>
+            
+            <!-- Session 2: Hedging Language -->
+            <div id="session2" class="section">
+                <h2>Session 2: Hedging Language & Tone Analysis</h2>
+                
+                <h3>2.1 Understanding Hedging in Academic Medical Texts</h3>
+                <p>Hedging represents a crucial feature of scientific writing, allowing authors to distinguish between established facts and emerging hypotheses (Writing Support, 2023). Research demonstrates that medical entrance examinations specifically test recognition of hedging devices to assess scientific literacy (Mount Saint Vincent University, 2021).</p>
+                
+                <div class="hedging-spectrum">
+                    <div class="spectrum-item">WEAK<br>Speculative</div>
+                    <div class="spectrum-item">MODERATE<br>Probabilistic</div>
+                    <div class="spectrum-item">STRONG<br>Assertive</div>
+                </div>
+                
+                <h3>Hedging Devices by Category</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Category</th>
+                            <th>Devices</th>
+                            <th>Example</th>
+                            <th>Certainty Level</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Lexical Verbs</td>
+                            <td>suggest, indicate, imply, appear, seem, tend</td>
+                            <td>"The study <em>suggests</em> a correlation..."</td>
+                            <td>Moderate-Weak</td>
+                        </tr>
+                        <tr>
+                            <td>Modal Verbs</td>
+                            <td>may, might, could (weak); should, would (moderate); will, must (strong)</td>
+                            <td>"CRISPR <em>may</em> introduce off-target effects"</td>
+                            <td>Variable</td>
+                        </tr>
+                        <tr>
+                            <td>Modal Adverbs</td>
+                            <td>possibly, perhaps (weak); probably, likely (moderate); certainly, definitely (strong)</td>
+                            <td>"The vaccine is <em>probably</em> effective"</td>
+                            <td>Variable</td>
+                        </tr>
+                        <tr>
+                            <td>Modal Adjectives</td>
+                            <td>possible, probable, likely, unlikely, doubtful</td>
+                            <td>"It is <em>unlikely</em> that single-dose treatments will suffice"</td>
+                            <td>Moderate-Weak</td>
+                        </tr>
+                        <tr>
+                            <td>Modal Nouns</td>
+                            <td>possibility, probability, likelihood, assumption</td>
+                            <td>"There is a <em>possibility</em> of transmission"</td>
+                            <td>Weak</td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <div class="strategy-box">
+                    <h4>Epistemic Modality Spectrum</h4>
+                    <p>According to the National Institutes of Health (2020), epistemic modality expresses writers' judgment about proposition probability. The spectrum ranges from speculative questions ("Is it true?") to unmarked common knowledge ("Medical structures reproduce social hierarchies") with modal markers occupying intermediate positions.</p>
+                </div>
+                
+                <h3>2.2 Tone & Attitude Vocabulary for Analysis</h3>
+                <p>Academic tone analysis requires precise vocabulary to describe authorial stance (Edubirdie, 2025). The following framework categorizes essential descriptors.</p>
+                
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Tone Category</th>
+                            <th>Descriptors</th>
+                            <th>Usage Context</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Objective/Scientific</td>
+                            <td>neutral, impartial, dispassionate, analytical, evidence-based</td>
+                            <td>Lab reports, literature reviews</td>
+                        </tr>
+                        <tr>
+                            <td>Subjective/Evaluative</td>
+                            <td>skeptical, cautious, tentative, critical, supportive, optimistic</td>
+                            <td>Critical analysis, position papers</td>
+                        </tr>
+                        <tr>
+                            <td>Strength Markers</td>
+                            <td>definitive, conclusive, speculative, provisional, hypothetical</td>
+                            <td>Evaluating claim robustness</td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <div class="practice-box">
+                    <h4>Analytical Practice</h4>
+                    <p>Evaluate the following statements for hedging and tone:</p>
+                    <ol>
+                        <li>"These findings <em>suggest</em> that sleep deprivation <em>may</em> compromise immune function." <span class="citation">(Speculative, cautious tone)</span></li>
+                        <li>"CRISPR <em>certainly</em> represents the most significant genetic breakthrough in decades." <span class="citation">(Strong, assertive tone—lacks hedging)</span></li>
+                        <li>"The evidence <em>appears to indicate</em> a <em>possible</em> link between vaccine timing and efficacy." <span class="citation">(Double hedging, highly tentative)</span></li>
+                    </ol>
+                </div>
+            </div>
+            
+            <!-- Session 3: Vocabulary -->
+            <div id="session3" class="section">
+                <h2>Session 3: Evidence-Based Vocabulary & Medical Idioms</h2>
+                
+                <h3>3.1 Academic Vocabulary: Evidence Strength Hierarchy</h3>
+                <p>The ability to discriminate between levels of evidentiary support distinguishes advanced academic readers (Ref-n-Write, 2024). This hierarchy organizes vocabulary by evidentiary strength.</p>
+                
+                <div class="evidence-hierarchy">
+                    <div class="hierarchy-item strong-evidence">
+                        <strong>STRONG EVIDENCE:</strong> substantiate, corroborate, verify, confirm, validate, demonstrate, prove, establish
+                    </div>
+                    <div class="hierarchy-item moderate-evidence">
+                        <strong>MODERATE EVIDENCE:</strong> indicate, suggest, imply, demonstrate (when qualified), show, reveal
+                    </div>
+                    <div class="hierarchy-item weak-evidence">
+                        <strong>WEAK EVIDENCE:</strong> allegedly, supposedly, reportedly, purportedly, seemingly, apparently
+                    </div>
+                </div>
+                
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Strength Level</th>
+                            <th>Verbs</th>
+                            <th>Contextual Example</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Weak</td>
+                            <td>allegedly, reportedly</td>
+                            <td>"The study <em>allegedly</em> used double-blind protocols"</td>
+                        </tr>
+                        <tr>
+                            <td>Moderate</td>
+                            <td>suggest, indicate</td>
+                            <td>"These results <em>suggest</em> need for larger trials"</td>
+                        </tr>
+                        <tr>
+                            <td>Strong</td>
+                            <td>substantiate, prove</td>
+                            <td>"Multiple trials have <em>substantiated</em> efficacy"</td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <h3>3.2 C1-Level Medical Idioms</h3>
+                <p>Idiomatic expressions constitute essential components of medical communication, particularly in patient-centered contexts (Global English Test, 2025; Onlearn, 2025).</p>
+                
+                <div class="idiom-card" onclick="toggleIdiom(this)">
+                    <strong>Health Status Idioms</strong>
+                    <ul style="display: none; margin-top: 10px;">
+                        <li><strong>Under the weather:</strong> Feeling mildly ill</li>
+                        <li><strong>On the mend:</strong> Recovering from illness</li>
+                        <li><strong>At death's door:</strong> Critically ill</li>
+                        <li><strong>A clean bill of health:</strong> Medically cleared</li>
+                        <li><strong>Back on your feet:</strong> Fully recovered</li>
+                    </ul>
+                </div>
+                
+                <div class="idiom-card" onclick="toggleIdiom(this)">
+                    <strong>Treatment & Procedure Idioms</strong>
+                    <ul style="display: none; margin-top: 10px;">
+                        <li><strong>Go under the knife:</strong> Undergo surgery</li>
+                        <li><strong>Just what the doctor ordered:</strong> Exactly what's needed</li>
+                        <li><strong>Take a turn for the worse:</strong> Condition deteriorates</li>
+                        <li><strong>A bitter pill to swallow:</strong> Difficult but necessary reality</li>
+                    </ul>
+                </div>
+                
+                <div class="idiom-card" onclick="toggleIdiom(this)">
+                    <strong>Professional Practice Idioms</strong>
+                    <ul style="display: none; margin-top: 10px;">
+                        <li><strong>Gut feeling:</strong> Intuitive clinical judgment</li>
+                        <li><strong>Hands are tied:</strong> Prevented from acting</li>
+                        <li><strong>Call the shots:</strong> Make major decisions</li>
+                        <li><strong>Crunching the numbers:</strong> Analyzing data</li>
+                    </ul>
+                </div>
+                
+                <div class="practice-box">
+                    <h4>Application Exercise</h4>
+                    <p>Complete the clinical scenario:</p>
+                    <p>"The patient was <em>under the weather</em> for days, but after treatment, he's now <em>on the mend</em> and expected to be <em>back on his feet</em> within a week. The positive prognosis is <em>just what the doctor ordered</em> for the worried family."</p>
+                </div>
+            </div>
+            
+            <!-- Session 4: Situational Dialogue -->
+            <div id="session4" class="section">
+                <h2>Session 4: Situational Dialogue & Professional Communication</h2>
+                
+                <h3>4.1 Medical Interview Question Patterns</h3>
+                <p>Medical entrance examinations, including Multiple Mini Interview (MMI) formats, assess communication skills through standardized patient scenarios (Savvy Pre-Med, 2021). The following framework derives from authentic assessment protocols.</p>
+                
+                <h3>Standard Doctor-Patient Dialogue Framework</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Communication Phase</th>
+                            <th>Key Questions</th>
+                            <th>Objective</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Location & Quality</td>
+                            <td>"Where does it hurt?" "Can you describe the pain?"</td>
+                            <td>Identify symptom characteristics</td>
+                        </tr>
+                        <tr>
+                            <td>Modifiers</td>
+                            <td>"Does anything make it better/worse?" "What effect does food have?"</td>
+                            <td>Determine aggravating/relieving factors</td>
+                        </tr>
+                        <tr>
+                            <td>Severity & Pattern</td>
+                            <td>"Rate pain 1-10?" "Constant or intermittent?"</td>
+                            <td>Quantify and pattern recognition</td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <h3>4.2 Practice Scenarios</h3>
+                
+                <div class="strategy-box">
+                    <h4>Scenario 1: Chest Pain Assessment (Adapted from UMSurabaya Repository, n.d.)</h4>
+                    <p><strong>Doctor:</strong> "Where does the discomfort occur?"</p>
+                    <p><strong>Patient:</strong> "Right across my chest, like pressure."</p>
+                    <p><strong>Doctor:</strong> "Does anything relieve it?"</p>
+                    <p><strong>Patient:</strong> "If I rest, it goes away."</p>
+                    <p><strong>Physician Task:</strong> Use hedging language to document: "Patient's symptoms <em>suggest</em> possible angina, though differential diagnosis <em>may include</em> musculoskeletal causes."</p>
+                </div>
+                
+                <div class="practice-box">
+                    <h4>Scenario 2: Ethical Communication Breakdown (MMI Format)</h4>
+                    <p><strong>Prompt:</strong> "You are a medical student. A peer has been placing medical equipment in their bag. Enter the room and address this situation."</p>
+                    <p><strong>Required Elements:</strong></p>
+                    <ol>
+                        <li>Maintain non-judgmental, professional tone</li>
+                        <li>Seek clarification using hedging: "I <em>may be</em> misunderstanding what I observed..."</li>
+                        <li>Reference institutional policies and patient safety</li>
+                        <li>Offer support if personal circumstances are involved</li>
+                    </ol>
+                </div>
+                
+                <div class="visual-diagram">
+                    <h4>Communication Flow Model</h4>
+                    <div class="flowchart">
+                        <div class="flow-step">Open Probe</div>
+                        <span class="flow-arrow">→</span>
+                        <div class="flow-step">Gather Data</div>
+                        <span class="flow-arrow">→</span>
+                        <div class="flow-step">Express Empathy</div>
+                        <br>
+                        <div class="flow-step">Clarify Concerns</div>
+                        <span class="flow-arrow">→</span>
+                        <div class="flow-step">Propose Solutions</div>
+                        <span class="flow-arrow">→</span>
+                        <div class="flow-step">Confirm Understanding</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Bibliography Section -->
+            <div id="bibliography" class="section">
+                <div class="bibliography">
+                    <h2>References</h2>
+                    
+                    <div class="bibliography-entry">
+                        Chiang Mai University. (n.d.). <em>English language proficiency requirement for graduate students</em> [PDF]. https://edu.ams.cmu.ac.th/ams-grad/generalforms/ENGLISH-en.pdf
+                    </div>
+                    
+                    <div class="bibliography-entry">
+                        Edubirdie. (2025, December 5). <em>Types of tones & examples: Improve your writing style</em>. https://edubirdie.com/blog/types-of-tone-in-writing
+                    </div>
+                    
+                    <div class="bibliography-entry">
+                        ExamSnap. (2025, May 26). <em>True, false, not given in IELTS reading: A complete strategy guide</em>. https://www.examsnap.com/certification/true-false-not-given-in-ielts-reading-a-complete-strategy-guide/
+                    </div>
+                    
+                    <div class="bibliography-entry">
+                        EAP Foundation. (2025, December 22). <em>Hedging using cautious language</em>. https://eapfoundation.com/writing/skills/hedging/
+                    </div>
+                    
+                    <div class="bibliography-entry">
+                        Global English Test. (2025, December 22). <em>Health and medical vocabulary in English: Key terms</em>. https://globalenglishtest.com/health-and-medicine-comprehensive-guide/
+                    </div>
+                    
+                    <div class="bibliography-entry">
+                        IELTS Jacky. (n.d.). <em>IELTS reading – True, false, not given questions</em>. https://www.ieltsjacky.com/ielts-reading-true-false-not-given.html
+                    </div>
+                    
+                    <div class="bibliography-entry">
+                        IELTSMaterial.com. (2025, February 11). <em>IELTS reading true false not given explained with tips & practice</em>. https://ieltsmaterial.com/true-false-not-given-ielts-reading/
+                    </div>
+                    
+                    <div class="bibliography-entry">
+                        IELTS New Zealand. (2024, September 18). <em>Your guide to IELTS reading: True, false, not given</em>. https://ielts.co.nz/newzealand/about/news-and-articles/article-ielts-reading-guide-true-false-not-given
+                    </div>
+                        
+                    <div class="bibliography-entry">
+                        Mount Saint Vincent University. (2021). <em>Hedging language in academic writing</em> [PDF]. https://www.msvu.ca/wp-content/uploads/2021/11/Hedging-Language-in-Academic-Writing.pdf
+                    </div>
+                    
+                    <div class="bibliography-entry">
+                        Onlearn. (2025, February 27). <em>Health idioms</em>. https://onlearn.es/quizzes/health-idioms
+                    </div>
+                    
+                    <div class="bibliography-entry">
+                        Ref-n-Write. (2024, June 24). <em>Hedging techniques in academic writing with examples</em>. https://www.ref-n-write.com/blog/hedging-techniques-in-academic-writing-with-examples/
+                    </div>
+                    
+                    <div class="bibliography-entry">
+                        San José State University Writing Center. (n.d.). <em>Hedging, softening, and writer's distance</em> [PDF]. https://www.sjsu.edu/writingcenter/docs/handouts/Hedging-Softening-Distance.pdf
+                    </div>
+                    
+                    <div class="bibliography-entry">
+                        Savvy Pre-Med. (2021, October 25). <em>250 sample MMI interview questions to practice in 2021</em>. https://www.savvypremed.com/blog/250-sample-mmi-interview-questions-to-practice-in-2021
+                    </div>
+                    
+                    <div class="bibliography-entry">
+                        University of Surabaya Repository. (n.d.). <em>English for medical</em> [PDF]. https://repository.um-surabaya.ac.id/id/eprint/5693/1/Modul_3_-_English_For_Medical_%281%29.pdf
+                    </div>
+                    
+                    <div class="bibliography-entry">
+                        UEFAP. (n.d.). <em>Writing features: Hedging</em>. https://www.uefap.org/writing-features-hedging/
+                    </div>
+                    
+                    <div class="bibliography-entry">
+                        University of Surabaya Repository. (n.d.). <em>English for medical</em> [PDF]. https://repository.um-surabaya.ac.id/id/eprint/5693/1/Modul_3_-_English_For_Medical_%281%29.pdf
+                    </div>
+                    
+                    <div class="bibliography-entry">
+                        National Institutes of Health. (2020). <em>The academic hedge part I: Modal tuning in your research</em>. <em>Journal of Graduate Medical Education</em>, 12(3), 8-11. https://pmc.ncbi.nlm.nih.gov/articles/PMC7138759/
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        function showSection(sectionId) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+            
+            // Show selected section
+            document.getElementById(sectionId).classList.add('active');
+            
+            // Update tab styles
+            const tabs = document.querySelectorAll('.nav-tab');
+            tabs.forEach(tab => {
+                tab.classList.remove('active');
+            });
+            event.target.classList.add('active');
+        }
+        
+        function toggleIdiom(card) {
+            const list = card.querySelector('ul');
+            if (list.style.display === 'none') {
+                list.style.display = 'block';
+            } else {
+                list.style.display = 'none';
+            }
+        }
+    </script>
+</body>
+</html>
